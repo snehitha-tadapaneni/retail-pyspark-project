@@ -89,15 +89,4 @@ Run tests locally via:
 make test
 ```
 
----
 
-### 🎙️ Interview Talk Track (6-8 bullets)
-
-1. **The Goal:** "I built an end-to-end PySpark Lakehouse pipeline to process retail sales data, model it into a Star Schema, and serve business-critical KPIs on a dashboard."
-2. **Ingestion (Bronze):** "Raw transactional and product data is generated and landed into the Bronze layer as raw Parquet files."
-3. **Data Quality (Silver):** "I used PySpark to clean the data. I built rules to drop duplicates and filter out bad records (like negative quantities) into a quarantine folder, while valid data was written to the Silver layer partitioned by event date."
-4. **Data Modeling (Gold):** "Using PySpark, I joined the transactional data with dimension tables using `Broadcast joins` to optimize shuffling. I built a central `fact_sales` table and two aggregated Marts."
-5. **Advanced Spark:** "To compute rolling 7-day revenue and rank top products within their specific categories, I utilized Spark Window Functions."
-6. **Serving & Dashboarding:** "The Gold tables are pushed into a Dockerized PostgreSQL instance, which serves as the backend for a Streamlit app displaying margin, AOV, and top products."
-7. **Orchestration:** "The entire DAG—from Bronze extraction to Postgres loading—is orchestrated using Prefect to ensure robust error handling and task dependency management."
-8. **Testing & CI/CD:** "I implemented unit tests for the Spark logic using `pytest` and automated the linting/testing process via GitHub Actions."
